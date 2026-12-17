@@ -1,5 +1,5 @@
 // Deutsch mit Elkali - service worker. Bump VERSION on every release (index.html changes are also picked up automatically).
-const VERSION='2026-12-17-1';
+const VERSION='2026-12-17-2';
 const CACHE='elkali-'+VERSION;
 const CORE=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
